@@ -1821,3 +1821,108 @@ ul.topic-tags {
   color: var(--text-muted);
   font-size: var(--text-xs);
 }
+
+/* OCR tool */
+.ocr-drop {
+  display: grid;
+  place-items: center;
+  gap: var(--space-2);
+  min-height: 11rem;
+  padding: var(--space-5);
+  text-align: center;
+  cursor: pointer;
+  background: var(--surface-sunken);
+  border: var(--border-width) dashed var(--border);
+}
+.ocr-drop:focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 2px;
+}
+.ocr-drop--over {
+  background: var(--accent-soft);
+  border-style: solid;
+}
+.ocr-drop strong {
+  font-family: var(--font-pixel);
+  font-size: var(--text-lg);
+}
+.ocr-drop p {
+  margin: 0;
+  max-width: 36rem;
+  color: var(--text-muted);
+  font-size: var(--text-sm);
+}
+.ocr-items {
+  display: grid;
+  gap: var(--space-2);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.ocr-item {
+  display: grid;
+  grid-template-columns: 4.5rem minmax(0, 1fr) auto;
+  gap: var(--space-3);
+  align-items: center;
+  padding: var(--space-2);
+  background: var(--surface);
+  border: var(--border-width) solid var(--border);
+}
+.ocr-item--selected {
+  background: var(--accent-soft);
+  box-shadow: var(--shadow-offset) var(--shadow-offset) 0 var(--shadow);
+}
+.ocr-item__pick {
+  display: contents;
+  font: inherit;
+  color: inherit;
+  text-align: start;
+  cursor: pointer;
+  background: none;
+  border: 0;
+}
+.ocr-item img {
+  width: 4.5rem;
+  height: 3.25rem;
+  object-fit: cover;
+  border: var(--border-width) solid var(--border);
+}
+.ocr-item__name {
+  overflow: hidden;
+  font-weight: 600;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.ocr-item__status {
+  color: var(--text-muted);
+  font-size: var(--text-sm);
+}
+.ocr-item__status--error {
+  color: var(--danger);
+}
+.ocr-bar {
+  height: 6px;
+  margin-top: var(--space-1);
+  background: var(--surface-sunken);
+  border: 1px solid var(--border);
+}
+.ocr-bar span {
+  display: block;
+  height: 100%;
+  background: var(--accent-2);
+}
+.ocr-view {
+  max-height: 22rem;
+  overflow: auto;
+  border: var(--border-width) solid var(--border);
+  background: var(--surface-sunken);
+}
+.ocr-view img {
+  display: block;
+  max-width: 100%;
+  margin-inline: auto;
+}
+.ocr-text {
+  min-height: 18rem;
+  line-height: 1.7;
+}

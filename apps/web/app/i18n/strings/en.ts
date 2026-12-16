@@ -241,6 +241,10 @@ export const en = {
       title: 'JSON',
       description: 'Pretty-print, minify, sort keys. Errors come with line and column.',
     },
+    ocr: {
+      title: 'Image to text',
+      description: 'OCR for screenshots and photos, in English and Chinese. Runs in your browser.',
+    },
   },
   play: {
     title: 'Play',
@@ -304,7 +308,7 @@ export const en = {
   tools: {
     title: 'Tools',
     description:
-      'Timestamps, color, encoding, UUID, JSON: all computed in your browser, nothing uploaded.',
+      'Timestamps, color, encoding, UUID, JSON, OCR: all computed in your browser, nothing uploaded.',
     lede: 'Handy little tools. Everything runs in your browser; nothing is uploaded.',
   },
   time: {
@@ -387,6 +391,33 @@ export const en = {
     errorAt: 'Line {line}, column {column}: {error}',
     copy: 'Copy output',
     replace: 'Replace input with output',
+  },
+  ocr: {
+    description:
+      'Free OCR: turn screenshots and photos into editable text, in English, Simplified and Traditional Chinese. Runs in your browser; images are never uploaded.',
+    lede: 'Drop, paste (Ctrl+V) or pick images. Recognition runs in your browser, so nothing is uploaded and there’s no limit.',
+    languages: 'Languages',
+    langs: { eng: 'English', chi_sim: 'Simplified Chinese', chi_tra: 'Traditional Chinese' },
+    pickLang: 'Pick at least one language.',
+    drop: 'Drop images here',
+    dropHint:
+      'or click to choose. Paste a screenshot with Ctrl+V. PNG, JPG, WebP, BMP; several at once is fine.',
+    images: 'Images',
+    remove: 'Remove {name}',
+    pasted: 'Pasted image {n}',
+    waiting: 'Waiting',
+    loading: 'Loading language data {pct}%',
+    reading: 'Reading {pct}%',
+    done: 'Done · {pct}% confidence',
+    failed: 'Failed: {error}',
+    result: 'Text',
+    placeholder: 'Recognized text shows up here. You can edit it.',
+    chars: '{n} characters',
+    joinCjk: 'Remove spaces between Chinese characters',
+    showImage: 'Show the image',
+    copy: 'Copy',
+    copyAll: 'Copy all',
+    tips: 'Screenshots read far better than photos of a screen. Tick only the languages you need: English alone is faster and more accurate. The first run downloads the language data (about 2–3 MB each); after that it’s quick.',
   },
   notes: {
     title: 'Notes',

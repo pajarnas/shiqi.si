@@ -16,6 +16,7 @@ export default [
       route('encode', 'routes/tools/encode.tsx'),
       route('uuid', 'routes/tools/uuid.tsx'),
       route('json', 'routes/tools/json.tsx'),
+      route('ocr', 'routes/tools/ocr.tsx'),
     ]),
     ...prefix('notes', [
       index('routes/notes/index.tsx'),

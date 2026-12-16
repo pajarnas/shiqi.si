@@ -5,7 +5,13 @@ import tseslint from 'typescript-eslint';
 
 export default tseslint.config(
   {
-    ignores: ['**/build/', '**/.react-router/', '**/node_modules/', 'apps/web/public/game/vendor/'],
+    ignores: [
+      '**/build/',
+      '**/.react-router/',
+      '**/node_modules/',
+      'apps/web/public/game/vendor/',
+      'apps/web/public/ocr/',
+    ],
   },
   js.configs.recommended,
   ...tseslint.configs.recommended,
