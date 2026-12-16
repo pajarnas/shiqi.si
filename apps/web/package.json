@@ -4,8 +4,8 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "dev": "react-router dev",
-    "build": "react-router build",
+    "dev": "node scripts/ocr-assets.mjs && react-router dev",
+    "build": "node scripts/ocr-assets.mjs && react-router build",
     "start": "react-router-serve ./build/server/index.js",
     "preview": "pnpm build && pnpm start",
     "typecheck": "react-router typegen && tsc -p ."
@@ -30,11 +30,15 @@
     "react-dom": "^19.2.8",
     "react-router": "^8.4.0",
     "redis": "^6.3.0",
-    "remark-gfm": "4.0.1"
+    "remark-gfm": "4.0.1",
+    "tesseract.js": "5.1.1"
   },
   "devDependencies": {
     "@mdx-js/rollup": "^3.1.1",
     "@react-router/dev": "^8.4.0",
+    "@tesseract.js-data/chi_sim": "1.0.0",
+    "@tesseract.js-data/chi_tra": "1.0.0",
+    "@tesseract.js-data/eng": "1.0.0",
     "@types/mdx": "^2.0.14",
     "@types/node": "^22",
     "@types/react": "^19.2.18",

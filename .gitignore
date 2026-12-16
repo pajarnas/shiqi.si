@@ -11,3 +11,4 @@ infra/server/.env
 dump.rdb
 infra/server/secrets.env
 infra/server/certs/
+apps/web/public/ocr/

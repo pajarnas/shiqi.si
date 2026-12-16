@@ -44,6 +44,7 @@ export const TOOLS: readonly Entry[] = [
   { path: '/tools/encode', key: 'encode', label: 'ENCODE', icon: 'swap' },
   { path: '/tools/uuid', key: 'uuid', label: 'UUID', icon: 'dice' },
   { path: '/tools/json', key: 'json', label: 'JSON', icon: 'braces' },
+  { path: '/tools/ocr', key: 'ocr', label: 'OCR', icon: 'magnifier' },
 ];
 
 /** Facts about the site and what's coming, listed on the home page; words in strings.home. */
@@ -96,6 +97,7 @@ export const PAGES = {
   encode: { file: 'tools/encode', eyebrow: 'ENCODE' },
   uuid: { file: 'tools/uuid', eyebrow: 'UUID' },
   json: { file: 'tools/json', eyebrow: 'JSON' },
+  ocr: { file: 'tools/ocr', eyebrow: 'OCR' },
   notes: { file: 'notes/', eyebrow: 'NOTES' },
   kafka: { file: 'kafka/', eyebrow: 'KAFKA' },
   rabbitmq: { file: 'rabbitmq/', eyebrow: 'RABBITMQ' },
